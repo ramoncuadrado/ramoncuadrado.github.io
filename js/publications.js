@@ -31,7 +31,7 @@ const PUBLICATIONS = [
     doi: "10.1021/acsami.5c04982"
   },
   {
-    n: 31, year: 2024, selected: true, cites: 139,
+    n: 31, year: 2024, selected: true, cites: 145,
     title: "The seventh blind test of crystal structure prediction: structure generation methods",
     summary: "Report on the seventh international blind test of crystal structure prediction, organised by the Cambridge Crystallographic Data Centre with seven target systems of increasing complexity. Many methods reproduced the structures of a small flexible molecule, few succeeded for the most complex targets, and disorder was predicted blindly for the first time.",
     authors: "L. M. Hunnisett, …, R. Cuadrado, …, J. C. Cole (154 authors)",
@@ -71,7 +71,7 @@ const PUBLICATIONS = [
     doi: "10.1063/5.0053950"
   },
   {
-    n: 26, year: 2020, selected: true, cites: 729,
+    n: 26, year: 2020, selected: true, cites: 753,
     title: "Siesta: Recent developments and applications",
     summary: "Review of the current capabilities of the SIESTA code, covering the developments added to its core method in recent years: full spin-orbit interaction, electron transport, DFT+U and hybrid functionals, time-dependent DFT, new solvers and interfaces to other codes and workflows.",
     authors: "A. García, N. Papior, …, R. Cuadrado, …, J. Junquera (35 authors)",
@@ -111,7 +111,7 @@ const PUBLICATIONS = [
     doi: "10.1038/s41598-018-21934-5"
   },
   {
-    n: 21, year: 2017, selected: true, cites: 59,
+    n: 21, year: 2017, selected: true, cites: 60,
     title: "Graphene-based synthetic antiferromagnets and ferrimagnets",
     summary: "Experiments and first-principles simulations establish that ultrathin Fe/graphene/Co films on Ir(111) show a robust perpendicular antiferromagnetic coupling that is stable above room temperature. The calculations confirm that graphene itself mediates the coupling, opening a route to graphene-based synthetic antiferromagnets.",
     authors: "P. Gargiani, R. Cuadrado, H. B. Vasili, M. Pruneda, M. Valvidares",
@@ -127,7 +127,7 @@ const PUBLICATIONS = [
     doi: "10.1016/j.jmmm.2017.07.085"
   },
   {
-    n: 19, year: 2017, cites: 60,
+    n: 19, year: 2017, cites: 61,
     title: "Voltage-induced coercivity reduction in nanoporous alloy films: a boost toward energy-efficient magnetic actuation",
     summary: "Applying an electric field to thick nanoporous Cu–Ni films strongly reduces their coercivity at room temperature, through voltage-induced changes in the magnetic anisotropy. Because the whole porous film contributes, the effect is no longer restricted to ultrathin films, which matters for low-power magnetic actuation and storage.",
     authors: "A. Quintana, J. Zhang, E. Isarain-Chávez, E. Menéndez, R. Cuadrado, R. Robles, M. D. Baró, M. Guerrero, S. Pané, B. J. Nelson, C. M. Müller, P. Ordejón, J. Nogués, E. Pellicer, J. Sort",
@@ -151,7 +151,7 @@ const PUBLICATIONS = [
     doi: "10.1088/0953-8984/28/15/156003"
   },
   {
-    n: 16, year: 2015, selected: true, cites: 80,
+    n: 16, year: 2015, selected: true, cites: 81,
     title: "Strain induced vortex core switching in planar magnetostrictive nanostructures",
     summary: "Micromagnetic simulations propose a new way to reverse a magnetic vortex core: a time-varying strain gradient applied to a magnetostrictive Fe–Ga structure through a piezoelectric layer. The reversal is deterministic and controlled by an electric field, of interest for magnetic storage.",
     authors: "T. A. Ostler, R. Cuadrado, R. W. Chantrell, A. W. Rushforth, S. A. Cavill",
@@ -215,7 +215,7 @@ const PUBLICATIONS = [
     doi: "10.1103/PhysRevB.86.224415"
   },
   {
-    n: 8, year: 2012, first: true, corr: true, selected: true, cites: 105,
+    n: 8, year: 2012, first: true, corr: true, selected: true, cites: 106,
     title: "Fully relativistic pseudopotential formalism under an atomic orbital basis: spin–orbit splittings and magnetic anisotropies",
     summary: "Implementation of spin-orbit coupling in the SIESTA code using fully relativistic pseudopotentials. It reproduces spin-orbit splittings from isolated atoms to bulk solids and surfaces, and gives magnetic anisotropy energies in good agreement with more costly full-potential methods.",
     authors: "R. Cuadrado, J. I. Cerdá",
@@ -223,7 +223,7 @@ const PUBLICATIONS = [
     doi: "10.1088/0953-8984/24/8/086005"
   },
   {
-    n: 7, year: 2010, first: true, cites: 81,
+    n: 7, year: 2010, first: true, cites: 82,
     title: "CoPc adsorption on Cu(111): origin of the C4 to C2 symmetry reduction",
     summary: "Calculations and scanning tunnelling microscopy data explain why cobalt phthalocyanine molecules look twofold instead of fourfold symmetric on Cu(111): the molecule deforms, with one of its two axes bending towards the surface. The effect is only reproduced when van der Waals interactions are included.",
     authors: "R. Cuadrado, J. I. Cerdá, Y. Wang, G. Xin, R. Berndt, H. Tang",

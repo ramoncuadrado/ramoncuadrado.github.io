@@ -2,13 +2,13 @@
   // Citations per year from Google Scholar. Update together with the date in index.html.
   var CITES = [
     { year: 2019, n: 57 },
-    { year: 2020, n: 60 },
-    { year: 2021, n: 113 },
-    { year: 2022, n: 148 },
-    { year: 2023, n: 162 },
-    { year: 2024, n: 200 },
-    { year: 2025, n: 278 },
-    { year: 2026, n: 292, partial: true }
+    { year: 2020, n: 61 },
+    { year: 2021, n: 111 },
+    { year: 2022, n: 149 },
+    { year: 2023, n: 161 },
+    { year: 2024, n: 202 },
+    { year: 2025, n: 277 },
+    { year: 2026, n: 330, partial: true }
   ];
 
   /* Publications ------------------------------------------------------- */
@@ -115,7 +115,9 @@
     if (!host) return;
 
     var W = 520, H = 210, padL = 34, padR = 8, padT = 22, padB = 26;
-    var max = 300, ticks = [0, 100, 200, 300];
+    var max = Math.ceil(Math.max.apply(null, CITES.map(function (d) { return d.n; })) / 100) * 100;
+    var ticks = [];
+    for (var t = 0; t <= max; t += 100) ticks.push(t);
     var plotW = W - padL - padR, plotH = H - padT - padB;
     var band = plotW / CITES.length;
     var barW = Math.min(24, band * 0.5);
@@ -123,7 +125,7 @@
 
     function y(v) { return padT + plotH - (v / max) * plotH; }
 
-    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Citations per year, 2019 to 2026, rising from 57 to 292">';
+    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Citations per year, ' + CITES[0].year + ' to ' + CITES[CITES.length - 1].year + ', rising from ' + CITES[0].n + ' to ' + CITES[CITES.length - 1].n + '">';
     ticks.forEach(function (t) {
       svg += '<line class="' + (t === 0 ? "c-base" : "c-grid") + '" x1="' + padL + '" x2="' + (W - padR) + '" y1="' + y(t) + '" y2="' + y(t) + '"/>';
       svg += '<text class="c-tick" x="' + (padL - 8) + '" y="' + (y(t) + 4) + '" text-anchor="end">' + t + "</text>";
