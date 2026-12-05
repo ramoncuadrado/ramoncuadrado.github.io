@@ -31,7 +31,7 @@ const PUBLICATIONS = [
     doi: "10.1021/acsami.5c04982"
   },
   {
-    n: 31, year: 2024, selected: true, cites: 145,
+    n: 31, year: 2024, selected: true, cites: 154,
     title: "The seventh blind test of crystal structure prediction: structure generation methods",
     summary: "Report on the seventh international blind test of crystal structure prediction, organised by the Cambridge Crystallographic Data Centre with seven target systems of increasing complexity. Many methods reproduced the structures of a small flexible molecule, few succeeded for the most complex targets, and disorder was predicted blindly for the first time.",
     authors: "L. M. Hunnisett, …, R. Cuadrado, …, J. C. Cole (154 authors)",
@@ -71,7 +71,7 @@ const PUBLICATIONS = [
     doi: "10.1063/5.0053950"
   },
   {
-    n: 26, year: 2020, selected: true, cites: 753,
+    n: 26, year: 2020, selected: true, cites: 769,
     title: "Siesta: Recent developments and applications",
     summary: "Review of the current capabilities of the SIESTA code, covering the developments added to its core method in recent years: full spin-orbit interaction, electron transport, DFT+U and hybrid functionals, time-dependent DFT, new solvers and interfaces to other codes and workflows.",
     authors: "A. García, N. Papior, …, R. Cuadrado, …, J. Junquera (35 authors)",
@@ -111,7 +111,7 @@ const PUBLICATIONS = [
     doi: "10.1038/s41598-018-21934-5"
   },
   {
-    n: 21, year: 2017, selected: true, cites: 60,
+    n: 21, year: 2017, selected: true, cites: 61,
     title: "Graphene-based synthetic antiferromagnets and ferrimagnets",
     summary: "Experiments and first-principles simulations establish that ultrathin Fe/graphene/Co films on Ir(111) show a robust perpendicular antiferromagnetic coupling that is stable above room temperature. The calculations confirm that graphene itself mediates the coupling, opening a route to graphene-based synthetic antiferromagnets.",
     authors: "P. Gargiani, R. Cuadrado, H. B. Vasili, M. Pruneda, M. Valvidares",
